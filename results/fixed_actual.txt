@@ -1,0 +1,27 @@
+Linear-list coursework reference: choose 1-7 for the seven tasks.
+0 show | 1 primes | 2 common hex | 3 sorted merge | 4 array delete
+5 count common | 6 unique merge | 7 list delete | 8 random | 9 reset | 10 exit > A [6]: 11 12 11 16 17 19
+B [7]: 16 11 20 16 23 11 24
+L1 forward: 11 12 11 16 17 19
+L1 backward: 19 17 16 11 12 11
+L2 forward: 16 11 20 16 23 11 24
+L2 backward: 24 11 23 16 20 11 16
+0 show | 1 primes | 2 common hex | 3 sorted merge | 4 array delete
+5 count common | 6 unique merge | 7 list delete | 8 random | 9 reset | 10 exit > Primes A: 11 11 17 19
+Primes B: 11 23 11
+0 show | 1 primes | 2 common hex | 3 sorted merge | 4 array delete
+5 count common | 6 unique merge | 7 list delete | 8 random | 9 reset | 10 exit > Common hex: B 10
+0 show | 1 primes | 2 common hex | 3 sorted merge | 4 array delete
+5 count common | 6 unique merge | 7 list delete | 8 random | 9 reset | 10 exit > Lc [13]: 11 11 11 11 12 16 16 16 17 19 20 23 24
+0 show | 1 primes | 2 common hex | 3 sorted merge | 4 array delete
+5 count common | 6 unique merge | 7 list delete | 8 random | 9 reset | 10 exit > A after removal [3]: 12 17 19
+0 show | 1 primes | 2 common hex | 3 sorted merge | 4 array delete
+5 count common | 6 unique merge | 7 list delete | 8 random | 9 reset | 10 exit > Distinct common: 2
+0 show | 1 primes | 2 common hex | 3 sorted merge | 4 array delete
+5 count common | 6 unique merge | 7 list delete | 8 random | 9 reset | 10 exit > L3 forward: 11 12 16 17 19 20 23 24
+L3 backward: 24 23 20 19 17 16 12 11
+0 show | 1 primes | 2 common hex | 3 sorted merge | 4 array delete
+5 count common | 6 unique merge | 7 list delete | 8 random | 9 reset | 10 exit > L1 after removal forward: 12 17 19
+L1 after removal backward: 19 17 12
+0 show | 1 primes | 2 common hex | 3 sorted merge | 4 array delete
+5 count common | 6 unique merge | 7 list delete | 8 random | 9 reset | 10 exit > 

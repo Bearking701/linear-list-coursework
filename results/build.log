@@ -1,0 +1,3 @@
+Edge checks passed: empty, delete all, delete first and last, no matches, resize, insert at front.
+Fixed case + 100 seeds: all 7 task outputs pass independent Python checks.
+Build and both Windows checks passed. Run linear_list.exe to open the menu.
